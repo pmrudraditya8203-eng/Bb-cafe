@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Bloom — Premium Artisan Cafe</title>
+  <meta name="description" content="Brew & Bloom is a premium artisan cafe serving single-origin coffee, fresh pastries, and seasonal plates in a warm, intentional space." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a1f0f'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-size='32' fill='%23d4af6a' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ TOP NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Brew and Bloom home">
+        <span class="brand-mark">B<span class="brand-amp">&amp;</span>B</span>
+        <span class="brand-name">Brew &amp; Bloom</span>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ OFF-CANVAS MENU ============ -->
+  <div class="overlay" id="menuOverlay" aria-hidden="true"></div>
+
+  <aside class="side-menu" id="sideMenu" aria-hidden="true" aria-label="Main navigation">
+    <div class="side-menu-head">
+      <span class="side-menu-title">Menu</span>
+      <button class="side-close" id="sideCloseBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="side-nav">
+      <a href="#home" class="side-link" data-link>Home</a>
+      <a href="#about" class="side-link" data-link>About</a>
+      <a href="#bestsellers" class="side-link" data-link>Bestsellers</a>
+      <a href="#gallery" class="side-link" data-link>Gallery</a>
+      <a href="#reviews" class="side-link" data-link>Reviews</a>
+      <a href="#faq" class="side-link" data-link>FAQ</a>
+      <a href="#contact" class="side-link" data-link>Contact</a>
+      <button class="side-link side-link--cta" id="openFullMenuBtn">Full Menu →</button>
+    </nav>
+    <div class="side-menu-foot">
+      <p class="side-tag">Open daily · 7am – 9pm</p>
+      <p class="side-addr">42 Linden Lane, SoMa<br/>San Francisco, CA</p>
+    </div>
+  </aside>
+
+  <!-- ============ HERO SLIDER ============ -->
+  <section id="home" class="hero">
+    <div class="slider" id="heroSlider">
+      <div class="slide is-active" style="background-image:url('https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1900&q=80');"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1900&q=80');"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1559496417-e7f25cb247cd?auto=format&fit=crop&w=1900&q=80');"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1900&q=80');"></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-reveal>Est. 2014 · San Francisco</p>
+      <h1 class="hero-title" data-reveal>Brew &amp; Bloom</h1>
+      <p class="hero-tagline" data-reveal>Slow mornings, single-origin coffee, and pastries baked at sunrise.</p>
+      <a href="#bestsellers" class="btn btn-primary" data-reveal>Explore Bestsellers</a>
+    </div>
+
+    <button class="slider-arrow slider-arrow--prev" id="prevSlide" aria-label="Previous slide">&#8249;</button>
+    <button class="slider-arrow slider-arrow--next" id="nextSlide" aria-label="Next slide">&#8250;</button>
+
+    <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Slide selector"></div>
+
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-image" data-reveal>
+        <img loading="lazy" alt="Barista pouring latte art into a ceramic cup at Brew and Bloom" src="https://images.unsplash.com/photo-1442975631115-c4f7b05b8a2c?auto=format&fit=crop&w=1100&q=80" />
+        <div class="about-image-stamp">
+          <span class="num">10</span>
+          <span class="lbl">Years of<br/>craft</span>
+        </div>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow" data-reveal>Our Story</p>
+        <h2 class="section-title" data-reveal>A quiet corner for people who take their coffee seriously.</h2>
+        <p data-reveal>
+          We started Brew &amp; Bloom in a converted flower shop in 2014 with a single espresso machine and a stubborn belief: that a great cup of coffee can change the shape of a day. A decade later, we still roast in small batches, still bake every morning at five, and still know most of our regulars by name.
+        </p>
+        <p data-reveal>
+          Our beans are sourced directly from farms in Ethiopia, Colombia, and Guatemala. Our pastries are made by hand. Our space is built for lingering — for the second cup, the long conversation, the chapter you didn't mean to finish.
+        </p>
+        <div class="about-stats" data-reveal>
+          <div><strong>14</strong><span>single-origin beans</span></div>
+          <div><strong>32</strong><span>seats &amp; sunlight</span></div>
+          <div><strong>5am</strong><span>fresh bake daily</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BESTSELLERS ============ -->
+  <section id="bestsellers" class="section bestsellers">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Loved by Regulars</p>
+        <h2 class="section-title" data-reveal>Our Bestsellers</h2>
+        <p class="section-sub" data-reveal>The cups and plates that keep our regulars coming back week after week.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card" data-reveal>
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=900&q=80');">
+            <span class="card-badge">Most Loved</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Brown Butter Latte</h3>
+            <p class="card-desc">Double espresso, steamed oat milk, brown butter syrup.</p>
+            <div class="card-foot"><span class="price">₹240</span><span class="pill">12oz</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1610632380989-680fe40816c6?auto=format&fit=crop&w=900&q=80');"></div>
+          <div class="card-body">
+            <h3 class="card-title">Single-Origin Pour Over</h3>
+            <p class="card-desc">Ethiopian Yirgacheffe, hand-poured. Bright, floral, citrus.</p>
+            <div class="card-foot"><span class="price">₹220</span><span class="pill">10oz</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80');">
+            <span class="card-badge">House Favorite</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Almond Croissant</h3>
+            <p class="card-desc">72-hour laminated dough, toasted almond cream, sea salt.</p>
+            <div class="card-foot"><span class="price">₹180</span><span class="pill">Fresh daily</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=80');"></div>
+          <div class="card-body">
+            <h3 class="card-title">Iced Spanish Latte</h3>
+            <p class="card-desc">Sweetened condensed milk, double espresso, slow ice.</p>
+            <div class="card-foot"><span class="price">₹260</span><span class="pill">16oz</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=80');"></div>
+          <div class="card-body">
+            <h3 class="card-title">Avocado Sourdough</h3>
+            <p class="card-desc">Country sourdough, smashed avocado, chili crisp, lemon.</p>
+            <div class="card-foot"><span class="price">₹320</span><span class="pill">Brunch</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80');">
+            <span class="card-badge">Seasonal</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Pistachio Cheesecake</h3>
+            <p class="card-desc">Sicilian pistachio, mascarpone cream, graham crust.</p>
+            <div class="card-foot"><span class="price">₹280</span><span class="pill">Slice</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="bestsellers-cta" data-reveal>
+        <button class="btn btn-outline" id="openFullMenuBtnInline">View Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Inside the Cafe</p>
+        <h2 class="section-title" data-reveal>A Place to Linger</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="g g1" data-reveal><img loading="lazy" alt="Pour-over coffee being prepared" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" /></figure>
+        <figure class="g g2" data-reveal><img loading="lazy" alt="Freshly baked croissants on a wooden board" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" /></figure>
+        <figure class="g g3" data-reveal><img loading="lazy" alt="Cafe interior with warm lighting" src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=700&q=80" /></figure>
+        <figure class="g g4" data-reveal><img loading="lazy" alt="Latte art in a white ceramic cup" src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=700&q=80" /></figure>
+        <figure class="g g5" data-reveal><img loading="lazy" alt="Coffee beans being roasted" src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=900&q=80" /></figure>
+        <figure class="g g6" data-reveal><img loading="lazy" alt="Cozy table with notebook and coffee" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" /></figure>
+        <figure class="g g7" data-reveal><img loading="lazy" alt="Espresso shot being pulled" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=700&q=80" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section id="reviews" class="section reviews">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Kind Words</p>
+        <h2 class="section-title" data-reveal>What Our Guests Say</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review" data-reveal>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-text">"The brown butter latte ruined every other coffee for me. Worth every minute of the walk across town."</p>
+          <div class="review-by">
+            <div class="avatar" style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80');"></div>
+            <div><strong>Anika Mehta</strong><span>Regular since 2019</span></div>
+          </div>
+        </article>
+
+        <article class="review" data-reveal>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-text">"Sunlit, slow, and unpretentious. The pour-over has notes I didn't know coffee could do. My favorite Sunday ritual."</p>
+          <div class="review-by">
+            <div class="avatar" style="background-image:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80');"></div>
+            <div><strong>Daniel Carver</strong><span>Architect</span></div>
+          </div>
+        </article>
+
+        <article class="review" data-reveal>
+          <div class="stars" aria-label="4 out of 5 stars">★★★★<span class="dim">★</span></div>
+          <p class="review-text">"That almond croissant is illegal. The pistachio cheesecake should be too. The staff actually smile and remember your order."</p>
+          <div class="review-by">
+            <div class="avatar" style="background-image:url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80');"></div>
+            <div><strong>Priya Shah</strong><span>Food writer</span></div>
+          </div>
+        </article>
+
+        <article class="review" data-reveal>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-text">"I do my best writing here. The Spanish latte and a window seat — it's the closest thing to a quiet superpower I've found."</p>
+          <div class="review-by">
+            <div class="avatar" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80');"></div>
+            <div><strong>Marcus Lee</strong><span>Novelist</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="section faq">
+    <div class="container faq-wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Good to Know</p>
+        <h2 class="section-title" data-reveal>Frequently Asked</h2>
+      </div>
+
+      <div class="accordion" id="accordion">
+        <div class="accord-item" data-reveal>
+          <button class="accord-q" aria-expanded="false">
+            <span>Do you take reservations?</span>
+            <span class="accord-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accord-a"><p>We hold a few tables for reservations on weekends and weekday evenings. For weekday mornings, we operate first-come, first-served — there's almost always a window seat by 9:30am.</p></div>
+        </div>
+
+        <div class="accord-item" data-reveal>
+          <button class="accord-q" aria-expanded="false">
+            <span>Do you offer non-dairy options?</span>
+            <span class="accord-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accord-a"><p>Always. Oat, almond, and coconut milk are house standards at no extra charge. Most of our pastries also have a daily vegan option.</p></div>
+        </div>
+
+        <div class="accord-item" data-reveal>
+          <button class="accord-q" aria-expanded="false">
+            <span>Is your coffee fair-trade?</span>
+            <span class="accord-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accord-a"><p>Yes. We buy direct-trade from farms we've personally visited in Ethiopia, Colombia, and Guatemala, paying well above fair-trade minimums.</p></div>
+        </div>
+
+        <div class="accord-item" data-reveal>
+          <button class="accord-q" aria-expanded="false">
+            <span>Can I work from the cafe?</span>
+            <span class="accord-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accord-a"><p>Absolutely. We offer free Wi-Fi and plenty of outlets. We ask that laptops stay closed during peak weekend brunch hours (10am – 1pm Sat &amp; Sun) to keep the room hospitable for everyone.</p></div>
+        </div>
+
+        <div class="accord-item" data-reveal>
+          <button class="accord-q" aria-expanded="false">
+            <span>Do you cater events?</span>
+            <span class="accord-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accord-a"><p>Yes — for parties of 15+ we offer pastry boxes, batch coffee, and on-site barista service. Email <em>events@brewandbloom.cafe</em> at least two weeks ahead.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow" data-reveal>Come Say Hello</p>
+        <h2 class="section-title" data-reveal>Visit Us</h2>
+        <p data-reveal>Tucked into a quiet block in SoMa — look for the amber light through the window.</p>
+
+        <ul class="contact-list" data-reveal>
+          <li>
+            <span class="ci">Address</span>
+            <span>42 Linden Lane, SoMa<br/>San Francisco, CA 94103</span>
+          </li>
+          <li>
+            <span class="ci">Phone</span>
+            <span><a href="tel:+14155550142">+1 (415) 555-0142</a></span>
+          </li>
+          <li>
+            <span class="ci">Email</span>
+            <span><a href="mailto:hello@brewandbloom.cafe">hello@brewandbloom.cafe</a></span>
+          </li>
+          <li>
+            <span class="ci">Hours</span>
+            <span>Mon – Fri · 7am – 9pm<br/>Sat – Sun · 8am – 10pm</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-map" data-reveal>
+        <iframe
+          title="Map to Brew and Bloom Cafe"
+          src="https://www.google.com/maps?q=SoMa+San+Francisco&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-mark brand-mark--lg">B<span class="brand-amp">&amp;</span>B</span>
+        <p class="footer-tag">Slow mornings, since 2014.</p>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Brew &amp; Bloom Cafe · Crafted in San Francisco</p>
+    </div>
+  </footer>
+
+  <!-- ============ FULL MENU PANEL ============ -->
+  <div class="full-menu-overlay" id="fullMenuOverlay" aria-hidden="true"></div>
+  <section class="full-menu" id="fullMenu" aria-hidden="true" aria-label="Full menu">
+    <div class="full-menu-head">
+      <div>
+        <p class="eyebrow eyebrow--light">The Full</p>
+        <h2 class="full-menu-title">Brew &amp; Bloom Menu</h2>
+      </div>
+      <button class="full-menu-close" id="fullMenuCloseBtn" aria-label="Close full menu">&times;</button>
+    </div>
+
+    <div class="full-menu-body">
+      <nav class="full-menu-tabs" id="menuTabs">
+        <button class="tab is-active" data-tab="hot">Hot Drinks</button>
+        <button class="tab" data-tab="cold">Cold Drinks</button>
+        <button class="tab" data-tab="snacks">Snacks</button>
+        <button class="tab" data-tab="desserts">Desserts</button>
+        <button class="tab" data-tab="brunch">Brunch</button>
+      </nav>
+
+      <div class="full-menu-list" id="menuList"><!-- populated by JS --></div>
+    </div>
+  </section>
+
+  <!-- ============ FLOATING BUTTONS ============ -->
+  <a class="float float-whatsapp" href="https://wa.me/14155550142?text=Hi%20Brew%20%26%20Bloom!%20I%27d%20like%20to%20ask%20about..." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.4 2.1 7.8L.3 31.6l8-2.1c2.3 1.3 5 1.9 7.7 1.9 8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4Zm0 28.4c-2.5 0-4.9-.7-7-1.9l-.5-.3-4.7 1.2 1.3-4.6-.3-.5C3.5 21 2.6 18.5 2.6 16 2.6 8.6 8.6 2.6 16 2.6c3.6 0 7 1.4 9.5 3.9 2.5 2.5 3.9 5.9 3.9 9.5 0 7.4-6 13.4-13.4 13.4Zm7.7-10c-.4-.2-2.5-1.2-2.9-1.4-.4-.1-.7-.2-.9.2-.3.4-1.1 1.4-1.4 1.7-.3.3-.5.3-.9.1-.4-.2-1.8-.7-3.4-2.1-1.3-1.1-2.1-2.5-2.4-2.9-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5-.1-.7-.1-.2-.9-2.2-1.3-3-.3-.8-.7-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.3 0 1.9 1.4 3.8 1.6 4.1.2.3 2.7 4.1 6.5 5.7.9.4 1.6.6 2.2.8.9.3 1.7.2 2.4.1.7-.1 2.5-1 2.8-2 .3-1 .3-1.8.2-2-.1-.2-.4-.3-.8-.5Z"/></svg>
+  </a>
+
+  <button class="float float-chatbot" id="chatToggleBtn" aria-label="Open Cafe Assistant chat">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2Zm3 6h2v2H7v-2Zm4 0h2v2h-2v-2Zm4 0h2v2h-2v-2Z"/></svg>
+  </button>
+
+  <!-- ============ CHATBOT WINDOW ============ -->
+  <section class="chatbot" id="chatbot" aria-hidden="true" aria-label="Cafe assistant chat">
+    <header class="chatbot-head">
+      <div class="chatbot-head-text">
+        <strong>Cafe Assistant</strong>
+        <span>Usually replies instantly</span>
+      </div>
+      <button class="chatbot-close" id="chatCloseBtn" aria-label="Close chat">&times;</button>
+    </header>
+
+    <div class="chatbot-body" id="chatBody" aria-live="polite"></div>
+
+    <form class="chatbot-form" id="chatForm" autocomplete="off">
+      <input type="text" id="chatInput" placeholder="Ask about coffee, prices, hours…" aria-label="Type a message" />
+      <button type="submit" aria-label="Send message">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m2 21 21-9L2 3v7l15 2-15 2v7Z"/></svg>
+      </button>
+    </form>
+  </section>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
